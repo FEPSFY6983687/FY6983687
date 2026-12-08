@@ -261,10 +261,11 @@ p.ex1 {
 
         // Calculate word count for each section and accumulate the total
         const AbstractCount = displayWordCount("Abstract_InText");
+        const IntroductionCount = displayWordCount("Introduction_InText");
         const AnalysisCount = displayWordCount("Analysis_InText");
 
         // Calculate the sum of all selected sections
-        const totalWordCount = AbstractCount + AnalysisCount;
+        const totalWordCount = AbstractCount + IntroductionCount + AnalysisCount;
 
         // Display the total word count
         document.getElementById("totalWordCount").innerText =
