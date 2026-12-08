@@ -78,7 +78,7 @@ p.ex1 {
 <body style="background-color:#FFFFFF;margin-left:50px;">
   <hr>
  <h3 id="Abstract">Abstract</h3>
- <p class "ex1">
+ <p class="ex1" id="Abstract_InText">
    In modern times we are always looking  for more eco-friendly designs to battle climate change.
    Did you know that Transport remains the largest emitting sector of greenhouse gas emissions,
    producing 29% of the UK’s total emissions in 2023. Road transport accounts for 89% of
@@ -93,8 +93,8 @@ p.ex1 {
    importance of the work engineers are doing becomes very apparent.
  </p>
 <h3 id=”Analysis and discussion”>Analysis and discussion</h3>
-  <p class="ex1">
-  The chemistry of the batteries 
+  <p class="ex1" id="Analysis_InText">
+   The chemistry of the batteries 
    Lithium-ion batteries are the most popular type of batteries used in electric vehicles and have
    some good advantages compared to other rechargeable batteries. Firstly their high energy
    density gives an advantage to store a lot of electrical energy. Also these batteries are light
@@ -120,12 +120,6 @@ p.ex1 {
    deep discharge cycles as 1000. As well the article describes the battery being able to be charged up to 80% 
    in less than one hour. Finally, development of a strong polymer gel membrane allows manufacturing 
    plastic lithium-ion batteries.
-   
-  
-  
-  
-  
-  
   </p>
   <!table of contents>
  <table>
@@ -213,6 +207,54 @@ p.ex1 {
 
     // Initial load to display the time on page load
     window.onload = getLastUpdatedTime;
+</script>
+
+
+
+<!-- ////////////////////////////////////////////// -->
+<!-- ////////////// Word count function /////////// -->
+<!-- ////////////////////////////////////////////// -->
+
+<!-- Placeholder for total word count -->
+<p id="totalWordCount"></p>
+
+<hr>
+
+<script>
+    // Function to calculate and display word count for a specified section
+    function displayWordCount(sectionId, outputId) {
+
+        // Get the text content from the specified section
+        const text = document.getElementById(sectionId).textContent;
+
+        // Split text into words based on spaces and filter out any empty strings
+        const wordArray = text.trim().split(/\s+/);
+
+        // Count the words
+        const wordCount = wordArray.length;
+
+        // Return the word count for summing purposes
+        return wordCount;
+    }
+
+    // Function to calculate and display total word count from selected sections
+    function displayTotalWordCount() {
+
+        // Calculate word count for each section and accumulate the total
+        const AbstractCount = displayWordCount("Abstract_InText");
+        const AnalysisCount = displayWordCount("Analysis_InText");
+
+        // Calculate the sum of all selected sections
+        const totalWordCount = AbstractCount + AnalysisCount;
+
+        // Display the total word count
+        document.getElementById("totalWordCount").innerText =
+            `Total word count: ${totalWordCount}`;
+    }
+
+    // Run the function for specific sections and display total count when the page loads
+    window.addEventListener("load", displayTotalWordCount);
+
 </script>
 </body>
 </html>
