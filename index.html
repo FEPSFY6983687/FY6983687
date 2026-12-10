@@ -245,7 +245,17 @@ h5 {
   battery degradation rate had reduced from 2.3% in 2019 to 1.8% in 2024.
     </p>
 
+<h3 id="Conclusion"><u>Conclusion</u></h3>
 
+<p class="ex1" id="Conclusion_InText">
+    Overall, it is important to note that batteries play an essential role in promoting a shift towards a better and more
+    environmentally friendly transport system.  Because of  The chemistry involved in the production of lithium-ion batteries,
+    these types of batteries enable electric cars to be energy efficient when compared to ICE cars, especially with regards to the
+    amount of greenhouse gases emitted by each type of car. There are still some problems relating to the environmental
+    impact of mining of the materials used in the construction of these batteries and battery degradation. 
+    But advancements in increasing battery life show how promising the  technology looks in the future.
+</p>
+  
   <h3 id="References"><u>References</u></h3>
 <ul>
     <li>
@@ -310,7 +320,9 @@ Available at:
  <tr>
    <td><a href="#Analysis and discussion">Analysis and discussion</a></td>
  </tr>
-
+<tr>
+    <td><a href="#Conclusion">Conclusion</a></td>
+</tr>
  <tr>
    <td><a href="#References">References</a></td> 
  </tr>
@@ -421,9 +433,10 @@ Available at:
         const AnalysisCount = displayWordCount("Analysis_InText");
         const BenefitsCount = displayWordCount("Benefits_InText");
         const ChallengesCount = displayWordCount("Challenges_InText");
+        const ConclusionCount = displayWordCount("Conclusion_InText");
 
         // Calculate the sum of all selected sections
-        const totalWordCount = AbstractCount + IntroductionCount + AnalysisCount + BenefitsCount + ChallengesCount;
+        const totalWordCount = AbstractCount + IntroductionCount + AnalysisCount + BenefitsCount + ChallengesCount + ConclusionCount;
 
         // Display the total word count
         document.getElementById("totalWordCount").innerText =
